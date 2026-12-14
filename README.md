@@ -10,5 +10,5 @@ To learn more about the VIEWS API and how to access its content, please visit th
 
 # Questions?
 
-Please contact [views@pcr.uu.se](mailto:views@pcr.uu.se).
+Please contact [info@viewsforecasting.org](mailto:info@viewsforecasting.org).
 
