@@ -1,6 +1,6 @@
-# VIEWS API (v.0.3)
+# VIEWS API 
 
-This repository documents the VIEWS API. It is written in `Python/FastAPI` and as such conforms to the OpenAPI standard. The API currently returns JSON, with all data currently being row-based and row-indexed (an array of observations, where each observation is its own array; not an array of columns).
+This repository documents the VIEWS API. It is written in `Python/FastAPI` and as such conforms to the OpenAPI standard. The API returns JSON, with all data currently being row-based and row-indexed (an array of observations, where each observation is its own array; not an array of columns).
 
 The VIEWS API is available at [https://api.viewsforecasting.org](https://api.viewsforecasting.org).
 
